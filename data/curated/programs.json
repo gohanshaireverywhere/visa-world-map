@@ -1,0 +1,55 @@
+{
+  "_comment": "Hand-written extra details shown in the country popup. Keyed by destination ISO3, then by requirement category (or '*' for any). Values are typical rules for ordinary tourist trips; always link the official source. Reviewed 2026-12-21. A future automated pipeline should own this file or replace it with a richer source.",
+  "programs": {
+    "USA": {
+      "eta": { "name": "ESTA (Visa Waiver Program)", "validity": "2 years, or until the passport expires if sooner", "stay": "Up to 90 days per visit", "source": "https://esta.cbp.dhs.gov/" },
+      "visa required": { "name": "B-1/B-2 visitor visa", "validity": "Set by reciprocity; often 10 years for many nationalities", "stay": "Usually up to 6 months per entry, decided at the border", "source": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html" }
+    },
+    "CAN": {
+      "eta": { "name": "Canada eTA", "validity": "5 years, or until the passport expires if sooner", "stay": "Usually up to 6 months per visit", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html" },
+      "visa required": { "name": "Visitor visa (temporary resident visa)", "validity": "Up to 10 years or passport expiry", "stay": "Usually up to 6 months per visit", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html" }
+    },
+    "GBR": {
+      "eta": { "name": "UK Electronic Travel Authorisation (ETA)", "validity": "2 years, or until the passport expires if sooner", "stay": "Up to 6 months per visit", "source": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" },
+      "visa required": { "name": "Standard Visitor visa", "validity": "Usually 6 months; long-term 2, 5 or 10 year visas exist", "stay": "Up to 6 months per visit", "source": "https://www.gov.uk/standard-visitor" }
+    },
+    "AUS": {
+      "eta": { "name": "Australian ETA (subclass 601) or eVisitor (subclass 651)", "validity": "12 months, multiple entry", "stay": "Up to 3 months per visit", "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601" },
+      "e-visa": { "name": "Visitor visa (subclass 600), applied online", "validity": "Usually 12 months", "stay": "Up to 3, 6 or 12 months as granted", "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600" }
+    },
+    "NZL": {
+      "eta": { "name": "NZeTA", "validity": "2 years", "stay": "Up to 3 months per visit (6 months for UK citizens)", "source": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta" }
+    },
+    "KOR": {
+      "eta": { "name": "K-ETA", "validity": "3 years, or until the passport expires if sooner", "stay": "Set by the visa-waiver agreement, usually 30 to 90 days", "source": "https://www.k-eta.go.kr/" }
+    },
+    "KEN": {
+      "eta": { "name": "Kenya eTA", "validity": "Single trip; apply up to 90 days before travel", "stay": "Up to 90 days", "source": "https://www.etakenya.go.ke/" }
+    },
+    "ISR": {
+      "eta": { "name": "ETA-IL", "validity": "2 years, or until the passport expires if sooner", "stay": "Up to 90 days per visit", "source": "https://www.gov.il/en/departments/topics/eta-il" }
+    },
+    "IND": {
+      "e-visa": { "name": "Indian e-Tourist Visa", "validity": "30 days (double entry), 1 year or 5 years (multiple entry), depending on the option chosen", "stay": "30 days on the short option; up to 90 days per visit on the long options for most nationalities", "source": "https://indianvisaonline.gov.in/evisa/" }
+    },
+    "LKA": {
+      "visa on arrival": { "name": "Sri Lanka ETA / visa on arrival", "validity": "Double entry", "stay": "Up to 30 days", "source": "https://www.eta.gov.lk/" }
+    },
+    "EGY": {
+      "visa on arrival": { "name": "Egypt visa on arrival", "validity": "Single entry", "stay": "Up to 30 days", "source": "https://www.visa2egypt.gov.eg/" },
+      "e-visa": { "name": "Egypt e-Visa", "validity": "Single or multiple entry, valid 90 or 180 days", "stay": "Up to 30 days per visit", "source": "https://www.visa2egypt.gov.eg/" }
+    },
+    "IDN": {
+      "visa on arrival": { "name": "Indonesia e-VoA / visa on arrival", "validity": "Single entry", "stay": "30 days, extendable once by 30 days", "source": "https://evisa.imigrasi.go.id/" }
+    },
+    "VNM": {
+      "e-visa": { "name": "Vietnam e-Visa", "validity": "Single or multiple entry", "stay": "Up to 90 days", "source": "https://evisa.gov.vn/" }
+    },
+    "TUR": {
+      "e-visa": { "name": "Turkey e-Visa", "validity": "180 days", "stay": "Usually up to 30 or 90 days within the validity, depending on nationality", "source": "https://www.evisa.gov.tr/" }
+    },
+    "CHN": {
+      "*": { "name": "China entry", "notes": "Many nationalities currently have temporary visa-free entry for 30 days, plus a 240-hour visa-free transit scheme. These trial policies have fixed end dates, so check before travelling.", "source": "https://en.nia.gov.cn/" }
+    }
+  }
+}

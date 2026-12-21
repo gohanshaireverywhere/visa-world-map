@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visa world map</title>
+<meta name="claude:search" content="An interactive 3D globe that shows where a passport can travel. Pick a nationality from a searchable list with flags, and every country is coloured by its entry rule: visa free, eTA, visa on arrival, e-visa, embassy visa or no admission. Click a country for stay length, validity and official links; shared visa areas like Schengen light up together. A passport power or visa requirements map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&family=Noto+Color+Emoji&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <h1>Where can my passport take me?</h1>
+    <p id="summary">Choose the country that issued your passport.</p>
+  </div>
+  <div class="pickers">
+    <div class="combo" id="passportCombo">
+      <label for="passportInput">Passport</label>
+      <div class="field">
+        <span class="flag" id="passportFlag" aria-hidden="true">🌐</span>
+        <input id="passportInput" type="text" role="combobox" aria-expanded="false" aria-controls="passportList" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Select nationality">
+        <button type="button" class="chev" tabindex="-1" aria-label="Show all passports">▾</button>
+      </div>
+      <ul id="passportList" role="listbox" hidden></ul>
+    </div>
+    <div class="combo small" id="compareCombo">
+      <label for="compareInput">Compare with</label>
+      <div class="field">
+        <span class="flag" id="compareFlag" aria-hidden="true">＋</span>
+        <input id="compareInput" type="text" role="combobox" aria-expanded="false" aria-controls="compareList" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Second passport">
+        <button type="button" class="clear" id="compareClear" aria-label="Stop comparing" hidden>✕</button>
+      </div>
+      <ul id="compareList" role="listbox" hidden></ul>
+    </div>
+    <div class="combo small" id="findCombo">
+      <label for="findInput">Find a destination</label>
+      <div class="field">
+        <span class="flag" aria-hidden="true">⌕</span>
+        <input id="findInput" type="text" role="combobox" aria-expanded="false" aria-controls="findList" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="e.g. Japan">
+      </div>
+      <ul id="findList" role="listbox" hidden></ul>
+    </div>
+  </div>
+</header>
+
+<main id="globe" aria-label="Interactive globe. Drag to rotate, scroll or pinch to zoom, click a country for details."></main>
+<div id="loading">Loading the map…</div>
+<div id="tooltip" hidden></div>
+
+<aside id="panel" hidden aria-live="polite">
+  <button type="button" id="panelClose" aria-label="Close">✕</button>
+  <div id="panelBody"></div>
+</aside>
+
+<footer class="legend">
+  <ul id="legend"></ul>
+  <p class="source" id="source"></p>
+</footer>
+
+<script src="https://unpkg.com/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

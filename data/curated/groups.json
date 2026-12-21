@@ -1,0 +1,65 @@
+{
+  "_comment": "Hand-maintained list of shared visa areas. When a user clicks a member country, every member is highlighted together. 'status' must be 'active' for the group to be highlighted; 'planned' groups are documented only. Reviewed 2026-12-21.",
+  "groups": [
+    {
+      "id": "schengen",
+      "name": "Schengen Area",
+      "status": "active",
+      "members": ["AUT","BEL","BGR","HRV","CZE","DNK","EST","FIN","FRA","DEU","GRC","HUN","ISL","ITA","LVA","LIE","LTU","LUX","MLT","NLD","NOR","POL","PRT","ROU","SVK","SVN","ESP","SWE","CHE"],
+      "associated": ["MCO","SMR","VAT"],
+      "rule": "One short-stay rule for the whole area: at most 90 days in any rolling 180-day period, counted across all member countries together.",
+      "notes": [
+        "A Schengen (type C) visa issued by one member is valid for travel in all members.",
+        "Monaco, San Marino and Vatican City are not formal members but have open borders with the area, so the same visa and stay rules apply in practice.",
+        "The Entry/Exit System (EES) registers fingerprints and a photo at the first crossing.",
+        "ETIAS (a travel authorisation for visa-exempt travellers) is not live yet; its launch has been postponed to 2027."
+      ],
+      "sources": ["https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en", "https://travel-europe.europa.eu/etias_en"]
+    },
+    {
+      "id": "ca4",
+      "name": "Central America-4 (CA-4)",
+      "status": "active",
+      "members": ["GTM","HND","SLV","NIC"],
+      "rule": "Visitors get one combined stay of up to 90 days for all four countries together, not 90 days each.",
+      "notes": ["A visa issued by one CA-4 country is generally accepted by the other three."],
+      "sources": ["https://en.wikipedia.org/wiki/Central_America-4_Border_Control_Agreement"]
+    },
+    {
+      "id": "eatv",
+      "name": "East Africa Tourist Visa",
+      "status": "active",
+      "members": ["KEN","UGA","RWA"],
+      "rule": "An optional joint tourist visa: 90 days, multiple entry between Kenya, Uganda and Rwanda.",
+      "notes": ["Each country also runs its own entry system (Kenya uses an eTA), so the joint visa is an alternative, not a requirement."],
+      "sources": ["https://www.immigration.go.ug/", "https://www.migration.gov.rw/"]
+    },
+    {
+      "id": "kaza",
+      "name": "KAZA Univisa",
+      "status": "active",
+      "members": ["ZMB","ZWE"],
+      "rule": "An optional joint visa for Zambia and Zimbabwe, valid 30 days, including day trips into Botswana via Kazungula.",
+      "notes": ["Availability at some border posts varies; check before travelling."],
+      "sources": ["https://kavangozambezi.org/tourist-visa/"]
+    },
+    {
+      "id": "gcc",
+      "name": "GCC Grand Tours Visa",
+      "status": "planned",
+      "members": ["SAU","ARE","QAT","BHR","KWT","OMN"],
+      "rule": "Planned single tourist visa for the six Gulf states. Not live as of this snapshot, so it is not highlighted.",
+      "notes": [],
+      "sources": ["https://gulfnews.com/business/tourism/gcc-unified-visa-to-be-launched-in-2026-saudi-minister-confirms-1.500337884"]
+    },
+    {
+      "id": "sadc-univisa",
+      "name": "SADC Univisa",
+      "status": "planned",
+      "members": [],
+      "rule": "Planned regional tourist visa for Southern Africa. Not live as of this snapshot.",
+      "notes": [],
+      "sources": ["https://atta.travel/resource/sadc-univisa-moves-closer-to-implementation-as-southern-africa-pushes-for-regional-connectivity.html"]
+    }
+  ]
+}
